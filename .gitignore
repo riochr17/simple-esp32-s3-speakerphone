@@ -1,0 +1,15 @@
+# ESP-IDF build outputs
+build/
+
+# Local configuration files (auto-generated)
+sdkconfig
+sdkconfig.old
+
+# Python environment and package managers
+.esp_idf_libs/
+dependencies.lock
+managed_components/
+
+# VS Code settings
+.vscode/
+.settings/
